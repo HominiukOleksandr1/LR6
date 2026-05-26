@@ -1,0 +1,15 @@
+C:\Users\danil\Desktop\98\е2\е2\bin\Debug\net8.0\ssss.exe
+C:\Users\danil\Desktop\98\е2\е2\bin\Debug\net8.0\ssss.deps.json
+C:\Users\danil\Desktop\98\е2\е2\bin\Debug\net8.0\ssss.runtimeconfig.json
+C:\Users\danil\Desktop\98\е2\е2\bin\Debug\net8.0\ssss.dll
+C:\Users\danil\Desktop\98\е2\е2\bin\Debug\net8.0\ssss.pdb
+C:\Users\danil\Desktop\98\е2\е2\obj\Debug\net8.0\ssss.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\danil\Desktop\98\е2\е2\obj\Debug\net8.0\ssss.AssemblyInfoInputs.cache
+C:\Users\danil\Desktop\98\е2\е2\obj\Debug\net8.0\ssss.AssemblyInfo.cs
+C:\Users\danil\Desktop\98\е2\е2\obj\Debug\net8.0\ssss.csproj.CoreCompileInputs.cache
+C:\Users\danil\Desktop\98\е2\е2\obj\Debug\net8.0\ssss.sourcelink.json
+C:\Users\danil\Desktop\98\е2\е2\obj\Debug\net8.0\ssss.dll
+C:\Users\danil\Desktop\98\е2\е2\obj\Debug\net8.0\refint\ssss.dll
+C:\Users\danil\Desktop\98\е2\е2\obj\Debug\net8.0\ssss.pdb
+C:\Users\danil\Desktop\98\е2\е2\obj\Debug\net8.0\ssss.genruntimeconfig.cache
+C:\Users\danil\Desktop\98\е2\е2\obj\Debug\net8.0\ref\ssss.dll
